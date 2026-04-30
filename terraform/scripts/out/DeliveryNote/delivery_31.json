@@ -1,0 +1,17 @@
+{
+  "delivery_id": "DN-2026-031",
+  "delivery_date": "2026-04-04",
+  "prefecture": "鳥取県",
+  "company_name": "有限会社鳥取電機",
+  "items": [
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 24,
+      "unit_price": 8000,
+      "amount": 192000
+    }
+  ],
+  "total_amount": 192000,
+  "remarks": "鳥取県向け定期納品"
+}

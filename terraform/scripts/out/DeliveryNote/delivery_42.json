@@ -1,0 +1,24 @@
+{
+  "delivery_id": "DN-2026-042",
+  "delivery_date": "2026-04-15",
+  "prefecture": "長崎県",
+  "company_name": "長崎県産業株式会社",
+  "items": [
+    {
+      "product_name": "商品D",
+      "model_number": "D-400",
+      "quantity": 9,
+      "unit_price": 35000,
+      "amount": 315000
+    },
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 3,
+      "unit_price": 15000,
+      "amount": 45000
+    }
+  ],
+  "total_amount": 360000,
+  "remarks": "長崎県向け定期納品"
+}

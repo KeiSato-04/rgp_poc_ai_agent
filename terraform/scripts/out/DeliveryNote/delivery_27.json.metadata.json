@@ -1,0 +1,12 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "大阪府",
+    "company": "大阪府産業株式会社",
+    "deliveryDate": "2026-04-28",
+    "models": [
+      "D-400"
+    ]
+  }
+}

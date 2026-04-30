@@ -1,0 +1,14 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "京都府",
+    "company": "京都商事株式会社",
+    "deliveryDate": "2026-04-27",
+    "models": [
+      "C-300",
+      "A-100",
+      "D-400"
+    ]
+  }
+}

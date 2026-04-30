@@ -1,0 +1,24 @@
+{
+  "delivery_id": "DN-2026-032",
+  "delivery_date": "2026-04-05",
+  "prefecture": "島根県",
+  "company_name": "株式会社島根県資材",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 1,
+      "unit_price": 2000,
+      "amount": 2000
+    },
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 29,
+      "unit_price": 8000,
+      "amount": 232000
+    }
+  ],
+  "total_amount": 234000,
+  "remarks": "島根県向け定期納品"
+}

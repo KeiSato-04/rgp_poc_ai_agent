@@ -1,0 +1,14 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "千葉県",
+    "company": "千葉県産業株式会社",
+    "deliveryDate": "2026-04-13",
+    "models": [
+      "C-300",
+      "D-400",
+      "A-100"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "沖縄県",
+    "company": "沖縄県産業株式会社",
+    "deliveryDate": "2026-04-20",
+    "models": [
+      "D-400",
+      "A-100"
+    ]
+  }
+}

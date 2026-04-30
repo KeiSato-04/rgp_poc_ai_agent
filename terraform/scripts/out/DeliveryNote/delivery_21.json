@@ -1,0 +1,17 @@
+{
+  "delivery_id": "DN-2026-021",
+  "delivery_date": "2026-04-22",
+  "prefecture": "岐阜県",
+  "company_name": "有限会社岐阜資材",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 18,
+      "unit_price": 2000,
+      "amount": 36000
+    }
+  ],
+  "total_amount": 36000,
+  "remarks": "岐阜県向け定期納品"
+}

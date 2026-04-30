@@ -1,0 +1,17 @@
+{
+  "delivery_id": "DN-2026-035",
+  "delivery_date": "2026-04-08",
+  "prefecture": "山口県",
+  "company_name": "株式会社山口県電機",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 25,
+      "unit_price": 2000,
+      "amount": 50000
+    }
+  ],
+  "total_amount": 50000,
+  "remarks": "山口県向け定期納品"
+}

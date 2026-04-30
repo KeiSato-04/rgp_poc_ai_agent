@@ -1,0 +1,13 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "滋賀県",
+    "company": "株式会社滋賀県電機",
+    "deliveryDate": "2026-04-26",
+    "models": [
+      "C-300",
+      "A-100"
+    ]
+  }
+}

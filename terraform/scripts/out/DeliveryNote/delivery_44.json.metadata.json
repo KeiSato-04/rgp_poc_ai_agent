@@ -1,0 +1,14 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "大分県",
+    "company": "株式会社大分県商事",
+    "deliveryDate": "2026-04-17",
+    "models": [
+      "D-400",
+      "C-300",
+      "A-100"
+    ]
+  }
+}

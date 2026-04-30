@@ -1,0 +1,31 @@
+{
+  "delivery_id": "DN-2026-012",
+  "delivery_date": "2026-04-13",
+  "prefecture": "千葉県",
+  "company_name": "千葉県産業株式会社",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 3,
+      "unit_price": 2000,
+      "amount": 6000
+    },
+    {
+      "product_name": "商品D",
+      "model_number": "D-400",
+      "quantity": 28,
+      "unit_price": 35000,
+      "amount": 980000
+    },
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 18,
+      "unit_price": 15000,
+      "amount": 270000
+    }
+  ],
+  "total_amount": 1256000,
+  "remarks": "千葉県向け定期納品"
+}

@@ -1,0 +1,31 @@
+{
+  "delivery_id": "DN-2026-009",
+  "delivery_date": "2026-04-10",
+  "prefecture": "栃木県",
+  "company_name": "株式会社栃木県テクノ",
+  "items": [
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 5,
+      "unit_price": 15000,
+      "amount": 75000
+    },
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 2,
+      "unit_price": 8000,
+      "amount": 16000
+    },
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 30,
+      "unit_price": 2000,
+      "amount": 60000
+    }
+  ],
+  "total_amount": 151000,
+  "remarks": "栃木県向け定期納品"
+}

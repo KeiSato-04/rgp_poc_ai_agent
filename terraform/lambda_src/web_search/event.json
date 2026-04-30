@@ -1,0 +1,1 @@
+﻿{"actionGroup":"WebSearch","apiPath":"/search","requestBody":{"content":{"application/json":{"properties":[{"value":"東京 新幹線 料金","name":"query"},{"value":3,"name":"max_results"}]}}},"httpMethod":"POST"}

@@ -1,0 +1,13 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "埼玉県",
+    "company": "埼玉県産業株式会社",
+    "deliveryDate": "2026-04-12",
+    "models": [
+      "B-200",
+      "A-100"
+    ]
+  }
+}

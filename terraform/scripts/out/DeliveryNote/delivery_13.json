@@ -1,0 +1,17 @@
+{
+  "delivery_id": "DN-2026-013",
+  "delivery_date": "2026-04-14",
+  "prefecture": "東京都",
+  "company_name": "有限会社東京システム",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 25,
+      "unit_price": 2000,
+      "amount": 50000
+    }
+  ],
+  "total_amount": 50000,
+  "remarks": "東京都向け定期納品"
+}

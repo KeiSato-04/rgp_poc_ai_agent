@@ -1,0 +1,31 @@
+{
+  "delivery_id": "DN-2026-038",
+  "delivery_date": "2026-04-11",
+  "prefecture": "愛媛県",
+  "company_name": "有限会社愛媛電機",
+  "items": [
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 3,
+      "unit_price": 15000,
+      "amount": 45000
+    },
+    {
+      "product_name": "商品D",
+      "model_number": "D-400",
+      "quantity": 6,
+      "unit_price": 35000,
+      "amount": 210000
+    },
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 16,
+      "unit_price": 2000,
+      "amount": 32000
+    }
+  ],
+  "total_amount": 287000,
+  "remarks": "愛媛県向け定期納品"
+}

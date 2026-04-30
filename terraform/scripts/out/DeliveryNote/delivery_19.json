@@ -1,0 +1,24 @@
+{
+  "delivery_id": "DN-2026-019",
+  "delivery_date": "2026-04-20",
+  "prefecture": "山梨県",
+  "company_name": "有限会社山梨サービス",
+  "items": [
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 26,
+      "unit_price": 8000,
+      "amount": 208000
+    },
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 18,
+      "unit_price": 2000,
+      "amount": 36000
+    }
+  ],
+  "total_amount": 244000,
+  "remarks": "山梨県向け定期納品"
+}

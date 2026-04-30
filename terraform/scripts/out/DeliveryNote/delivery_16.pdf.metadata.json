@@ -1,0 +1,13 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "富山県",
+    "company": "富山システム株式会社",
+    "deliveryDate": "2026-04-17",
+    "models": [
+      "C-300",
+      "B-200"
+    ]
+  }
+}

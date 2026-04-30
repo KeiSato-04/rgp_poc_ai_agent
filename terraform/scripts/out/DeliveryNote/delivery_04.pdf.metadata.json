@@ -1,0 +1,14 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "宮城県",
+    "company": "宮城電機株式会社",
+    "deliveryDate": "2026-04-05",
+    "models": [
+      "B-200",
+      "D-400",
+      "A-100"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "奈良県",
+    "company": "奈良資材株式会社",
+    "deliveryDate": "2026-04-02",
+    "models": [
+      "D-400",
+      "C-300"
+    ]
+  }
+}

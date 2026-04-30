@@ -1,0 +1,24 @@
+{
+  "delivery_id": "DN-2026-029",
+  "delivery_date": "2026-04-02",
+  "prefecture": "奈良県",
+  "company_name": "奈良資材株式会社",
+  "items": [
+    {
+      "product_name": "商品D",
+      "model_number": "D-400",
+      "quantity": 9,
+      "unit_price": 35000,
+      "amount": 315000
+    },
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 19,
+      "unit_price": 2000,
+      "amount": 38000
+    }
+  ],
+  "total_amount": 353000,
+  "remarks": "奈良県向け定期納品"
+}

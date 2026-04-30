@@ -1,0 +1,13 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "島根県",
+    "company": "株式会社島根県資材",
+    "deliveryDate": "2026-04-05",
+    "models": [
+      "C-300",
+      "B-200"
+    ]
+  }
+}

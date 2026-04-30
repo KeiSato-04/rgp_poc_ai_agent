@@ -1,0 +1,13 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "宮崎県",
+    "company": "宮崎県産業株式会社",
+    "deliveryDate": "2026-04-18",
+    "models": [
+      "C-300",
+      "D-400"
+    ]
+  }
+}

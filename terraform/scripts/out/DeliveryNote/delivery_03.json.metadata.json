@@ -1,0 +1,14 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "岩手県",
+    "company": "岩手県産業株式会社",
+    "deliveryDate": "2026-04-04",
+    "models": [
+      "A-100",
+      "C-300",
+      "B-200"
+    ]
+  }
+}

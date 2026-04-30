@@ -1,0 +1,31 @@
+{
+  "delivery_id": "DN-2026-044",
+  "delivery_date": "2026-04-17",
+  "prefecture": "大分県",
+  "company_name": "株式会社大分県商事",
+  "items": [
+    {
+      "product_name": "商品D",
+      "model_number": "D-400",
+      "quantity": 26,
+      "unit_price": 35000,
+      "amount": 910000
+    },
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 29,
+      "unit_price": 2000,
+      "amount": 58000
+    },
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 10,
+      "unit_price": 15000,
+      "amount": 150000
+    }
+  ],
+  "total_amount": 1118000,
+  "remarks": "大分県向け定期納品"
+}

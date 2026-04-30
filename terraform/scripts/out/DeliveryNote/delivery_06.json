@@ -1,0 +1,17 @@
+{
+  "delivery_id": "DN-2026-006",
+  "delivery_date": "2026-04-07",
+  "prefecture": "山形県",
+  "company_name": "株式会社山形県サービス",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 5,
+      "unit_price": 2000,
+      "amount": 10000
+    }
+  ],
+  "total_amount": 10000,
+  "remarks": "山形県向け定期納品"
+}

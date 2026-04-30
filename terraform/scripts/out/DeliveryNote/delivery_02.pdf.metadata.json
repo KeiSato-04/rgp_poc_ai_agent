@@ -1,0 +1,12 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "青森県",
+    "company": "青森県産業株式会社",
+    "deliveryDate": "2026-04-03",
+    "models": [
+      "C-300"
+    ]
+  }
+}

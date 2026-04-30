@@ -1,0 +1,24 @@
+{
+  "delivery_id": "DN-2026-011",
+  "delivery_date": "2026-04-12",
+  "prefecture": "埼玉県",
+  "company_name": "埼玉県産業株式会社",
+  "items": [
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 11,
+      "unit_price": 8000,
+      "amount": 88000
+    },
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 1,
+      "unit_price": 15000,
+      "amount": 15000
+    }
+  ],
+  "total_amount": 103000,
+  "remarks": "埼玉県向け定期納品"
+}

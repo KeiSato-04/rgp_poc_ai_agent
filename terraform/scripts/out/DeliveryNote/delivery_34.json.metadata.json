@@ -1,0 +1,13 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "広島県",
+    "company": "株式会社広島県商事",
+    "deliveryDate": "2026-04-07",
+    "models": [
+      "C-300",
+      "A-100"
+    ]
+  }
+}

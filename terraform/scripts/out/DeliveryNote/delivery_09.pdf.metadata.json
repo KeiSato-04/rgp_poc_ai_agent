@@ -1,0 +1,14 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "栃木県",
+    "company": "株式会社栃木県テクノ",
+    "deliveryDate": "2026-04-10",
+    "models": [
+      "A-100",
+      "B-200",
+      "C-300"
+    ]
+  }
+}

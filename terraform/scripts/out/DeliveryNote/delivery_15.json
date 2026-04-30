@@ -1,0 +1,31 @@
+{
+  "delivery_id": "DN-2026-015",
+  "delivery_date": "2026-04-16",
+  "prefecture": "新潟県",
+  "company_name": "新潟県産業株式会社",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 23,
+      "unit_price": 2000,
+      "amount": 46000
+    },
+    {
+      "product_name": "商品D",
+      "model_number": "D-400",
+      "quantity": 18,
+      "unit_price": 35000,
+      "amount": 630000
+    },
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 25,
+      "unit_price": 15000,
+      "amount": 375000
+    }
+  ],
+  "total_amount": 1051000,
+  "remarks": "新潟県向け定期納品"
+}

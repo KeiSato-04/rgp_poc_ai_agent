@@ -1,0 +1,24 @@
+{
+  "delivery_id": "DN-2026-041",
+  "delivery_date": "2026-04-14",
+  "prefecture": "佐賀県",
+  "company_name": "佐賀資材株式会社",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 8,
+      "unit_price": 2000,
+      "amount": 16000
+    },
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 19,
+      "unit_price": 8000,
+      "amount": 152000
+    }
+  ],
+  "total_amount": 168000,
+  "remarks": "佐賀県向け定期納品"
+}

@@ -1,0 +1,24 @@
+{
+  "delivery_id": "DN-2026-025",
+  "delivery_date": "2026-04-26",
+  "prefecture": "滋賀県",
+  "company_name": "株式会社滋賀県電機",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 5,
+      "unit_price": 2000,
+      "amount": 10000
+    },
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 8,
+      "unit_price": 15000,
+      "amount": 120000
+    }
+  ],
+  "total_amount": 130000,
+  "remarks": "滋賀県向け定期納品"
+}

@@ -1,0 +1,17 @@
+{
+  "delivery_id": "DN-2026-033",
+  "delivery_date": "2026-04-06",
+  "prefecture": "岡山県",
+  "company_name": "有限会社岡山電機",
+  "items": [
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 23,
+      "unit_price": 8000,
+      "amount": 184000
+    }
+  ],
+  "total_amount": 184000,
+  "remarks": "岡山県向け定期納品"
+}

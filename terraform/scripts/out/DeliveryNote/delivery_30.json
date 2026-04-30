@@ -1,0 +1,31 @@
+{
+  "delivery_id": "DN-2026-030",
+  "delivery_date": "2026-04-03",
+  "prefecture": "和歌山県",
+  "company_name": "有限会社和歌山資材",
+  "items": [
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 8,
+      "unit_price": 8000,
+      "amount": 64000
+    },
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 18,
+      "unit_price": 15000,
+      "amount": 270000
+    },
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 28,
+      "unit_price": 2000,
+      "amount": 56000
+    }
+  ],
+  "total_amount": 390000,
+  "remarks": "和歌山県向け定期納品"
+}

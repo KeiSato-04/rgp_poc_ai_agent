@@ -1,0 +1,31 @@
+{
+  "delivery_id": "DN-2026-008",
+  "delivery_date": "2026-04-09",
+  "prefecture": "茨城県",
+  "company_name": "有限会社茨城資材",
+  "items": [
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 8,
+      "unit_price": 15000,
+      "amount": 120000
+    },
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 18,
+      "unit_price": 8000,
+      "amount": 144000
+    },
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 24,
+      "unit_price": 2000,
+      "amount": 48000
+    }
+  ],
+  "total_amount": 312000,
+  "remarks": "茨城県向け定期納品"
+}

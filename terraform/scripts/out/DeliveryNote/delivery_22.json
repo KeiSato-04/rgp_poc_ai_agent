@@ -1,0 +1,17 @@
+{
+  "delivery_id": "DN-2026-022",
+  "delivery_date": "2026-04-23",
+  "prefecture": "静岡県",
+  "company_name": "株式会社静岡県工業",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 24,
+      "unit_price": 2000,
+      "amount": 48000
+    }
+  ],
+  "total_amount": 48000,
+  "remarks": "静岡県向け定期納品"
+}

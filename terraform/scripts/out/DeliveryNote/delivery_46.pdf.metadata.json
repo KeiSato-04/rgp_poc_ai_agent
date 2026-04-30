@@ -1,0 +1,14 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "鹿児島県",
+    "company": "株式会社鹿児島県サービス",
+    "deliveryDate": "2026-04-19",
+    "models": [
+      "B-200",
+      "D-400",
+      "C-300"
+    ]
+  }
+}

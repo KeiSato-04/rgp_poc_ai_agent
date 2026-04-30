@@ -1,0 +1,24 @@
+{
+  "delivery_id": "DN-2026-037",
+  "delivery_date": "2026-04-10",
+  "prefecture": "香川県",
+  "company_name": "株式会社香川県電機",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 22,
+      "unit_price": 2000,
+      "amount": 44000
+    },
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 16,
+      "unit_price": 15000,
+      "amount": 240000
+    }
+  ],
+  "total_amount": 284000,
+  "remarks": "香川県向け定期納品"
+}

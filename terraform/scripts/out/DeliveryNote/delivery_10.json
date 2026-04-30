@@ -1,0 +1,17 @@
+{
+  "delivery_id": "DN-2026-010",
+  "delivery_date": "2026-04-11",
+  "prefecture": "群馬県",
+  "company_name": "株式会社群馬県システム",
+  "items": [
+    {
+      "product_name": "商品D",
+      "model_number": "D-400",
+      "quantity": 5,
+      "unit_price": 35000,
+      "amount": 175000
+    }
+  ],
+  "total_amount": 175000,
+  "remarks": "群馬県向け定期納品"
+}

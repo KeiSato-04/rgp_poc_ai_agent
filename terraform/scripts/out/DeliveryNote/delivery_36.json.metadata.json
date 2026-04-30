@@ -1,0 +1,12 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "徳島県",
+    "company": "有限会社徳島電機",
+    "deliveryDate": "2026-04-09",
+    "models": [
+      "C-300"
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ダークテーマ (デフォルト) */
+:root {
+  --surface-950: #020617;
+  --surface-900: #0f172a;
+  --surface-800: #1e293b;
+  --surface-700: #334155;
+  --surface-600: #475569;
+  --surface-500: #64748b;
+  --surface-400: #94a3b8;
+  --surface-300: #cbd5e1;
+  --surface-200: #e2e8f0;
+  --surface-100: #f1f5f9;
+  --surface-50:  #f8fafc;
+}
+
+/* ライトテーマ */
+html.light {
+  --surface-950: #f8fafc;
+  --surface-900: #f1f5f9;
+  --surface-800: #e2e8f0;
+  --surface-700: #cbd5e1;
+  --surface-600: #94a3b8;
+  --surface-500: #64748b;
+  --surface-400: #475569;
+  --surface-300: #334155;
+  --surface-200: #1e293b;
+  --surface-100: #0f172a;
+  --surface-50:  #020617;
+}
+
+html.light .text-white {
+  color: #0f172a !important;
+}
+
+html.light .placeholder-surface-500::placeholder {
+  color: #334155;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-family: 'Inter', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-surface-900 text-white;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  /* カスタムスクロールバー */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-surface-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-surface-700 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-surface-600;
+  }
+}
+
+@layer components {
+  .field-input {
+    @apply w-full bg-surface-800 text-white text-sm rounded-lg px-3 py-2 border border-surface-700
+           focus:border-brand-500 focus:outline-none placeholder-surface-500 transition-colors;
+  }
+
+  /* Prose overrides for dark mode */
+  .prose-invert {
+    --tw-prose-body: theme('colors.surface.200');
+    --tw-prose-headings: theme('colors.white');
+    --tw-prose-links: theme('colors.brand.400');
+    --tw-prose-bold: theme('colors.white');
+    --tw-prose-code: theme('colors.brand.300');
+    --tw-prose-pre-bg: theme('colors.surface.900');
+  }
+
+  .prose p {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .prose li {
+    margin-top: 0.125rem;
+    margin-bottom: 0.125rem;
+  }
+}

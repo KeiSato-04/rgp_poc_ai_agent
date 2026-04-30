@@ -1,0 +1,24 @@
+{
+  "delivery_id": "DN-2026-014",
+  "delivery_date": "2026-04-15",
+  "prefecture": "神奈川県",
+  "company_name": "株式会社神奈川県電機",
+  "items": [
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 11,
+      "unit_price": 8000,
+      "amount": 88000
+    },
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 22,
+      "unit_price": 2000,
+      "amount": 44000
+    }
+  ],
+  "total_amount": 132000,
+  "remarks": "神奈川県向け定期納品"
+}

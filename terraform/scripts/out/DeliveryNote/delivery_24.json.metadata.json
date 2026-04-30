@@ -1,0 +1,13 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "三重県",
+    "company": "三重県産業株式会社",
+    "deliveryDate": "2026-04-25",
+    "models": [
+      "C-300",
+      "D-400"
+    ]
+  }
+}

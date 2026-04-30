@@ -1,0 +1,31 @@
+{
+  "delivery_id": "DN-2026-020",
+  "delivery_date": "2026-04-21",
+  "prefecture": "長野県",
+  "company_name": "有限会社長野電機",
+  "items": [
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 19,
+      "unit_price": 15000,
+      "amount": 285000
+    },
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 10,
+      "unit_price": 2000,
+      "amount": 20000
+    },
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 14,
+      "unit_price": 8000,
+      "amount": 112000
+    }
+  ],
+  "total_amount": 417000,
+  "remarks": "長野県向け定期納品"
+}

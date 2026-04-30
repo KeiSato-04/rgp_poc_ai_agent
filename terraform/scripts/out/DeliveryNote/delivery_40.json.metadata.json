@@ -1,0 +1,12 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "福岡県",
+    "company": "株式会社福岡県商事",
+    "deliveryDate": "2026-04-13",
+    "models": [
+      "C-300"
+    ]
+  }
+}

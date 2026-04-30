@@ -1,0 +1,13 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "愛知県",
+    "company": "株式会社愛知県サービス",
+    "deliveryDate": "2026-04-24",
+    "models": [
+      "C-300",
+      "D-400"
+    ]
+  }
+}

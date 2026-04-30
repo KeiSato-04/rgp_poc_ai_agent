@@ -1,0 +1,31 @@
+{
+  "delivery_id": "DN-2026-003",
+  "delivery_date": "2026-04-04",
+  "prefecture": "岩手県",
+  "company_name": "岩手県産業株式会社",
+  "items": [
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 13,
+      "unit_price": 15000,
+      "amount": 195000
+    },
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 6,
+      "unit_price": 2000,
+      "amount": 12000
+    },
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 17,
+      "unit_price": 8000,
+      "amount": 136000
+    }
+  ],
+  "total_amount": 343000,
+  "remarks": "岩手県向け定期納品"
+}

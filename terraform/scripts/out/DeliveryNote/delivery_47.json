@@ -1,0 +1,24 @@
+{
+  "delivery_id": "DN-2026-047",
+  "delivery_date": "2026-04-20",
+  "prefecture": "沖縄県",
+  "company_name": "沖縄県産業株式会社",
+  "items": [
+    {
+      "product_name": "商品D",
+      "model_number": "D-400",
+      "quantity": 21,
+      "unit_price": 35000,
+      "amount": 735000
+    },
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 3,
+      "unit_price": 15000,
+      "amount": 45000
+    }
+  ],
+  "total_amount": 780000,
+  "remarks": "沖縄県向け定期納品"
+}

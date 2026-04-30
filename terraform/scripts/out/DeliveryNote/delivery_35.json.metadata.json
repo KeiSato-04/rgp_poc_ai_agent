@@ -1,0 +1,12 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "山口県",
+    "company": "株式会社山口県電機",
+    "deliveryDate": "2026-04-08",
+    "models": [
+      "C-300"
+    ]
+  }
+}

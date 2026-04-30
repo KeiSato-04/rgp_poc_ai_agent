@@ -1,0 +1,17 @@
+{
+  "delivery_id": "DN-2026-040",
+  "delivery_date": "2026-04-13",
+  "prefecture": "福岡県",
+  "company_name": "株式会社福岡県商事",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 2,
+      "unit_price": 2000,
+      "amount": 4000
+    }
+  ],
+  "total_amount": 4000,
+  "remarks": "福岡県向け定期納品"
+}

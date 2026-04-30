@@ -1,0 +1,31 @@
+{
+  "delivery_id": "DN-2026-039",
+  "delivery_date": "2026-04-12",
+  "prefecture": "高知県",
+  "company_name": "有限会社高知工業",
+  "items": [
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 18,
+      "unit_price": 8000,
+      "amount": 144000
+    },
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 21,
+      "unit_price": 15000,
+      "amount": 315000
+    },
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 10,
+      "unit_price": 2000,
+      "amount": 20000
+    }
+  ],
+  "total_amount": 479000,
+  "remarks": "高知県向け定期納品"
+}

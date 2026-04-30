@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(aws lambda *)",
+      "Bash(aws bedrock-agent *)",
+      "Bash(AWS_PROFILE=AWSStudy terraform plan)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}

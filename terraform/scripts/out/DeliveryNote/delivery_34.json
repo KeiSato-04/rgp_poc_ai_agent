@@ -1,0 +1,24 @@
+{
+  "delivery_id": "DN-2026-034",
+  "delivery_date": "2026-04-07",
+  "prefecture": "広島県",
+  "company_name": "株式会社広島県商事",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 1,
+      "unit_price": 2000,
+      "amount": 2000
+    },
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 12,
+      "unit_price": 15000,
+      "amount": 180000
+    }
+  ],
+  "total_amount": 182000,
+  "remarks": "広島県向け定期納品"
+}

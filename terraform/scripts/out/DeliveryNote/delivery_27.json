@@ -1,0 +1,17 @@
+{
+  "delivery_id": "DN-2026-027",
+  "delivery_date": "2026-04-28",
+  "prefecture": "大阪府",
+  "company_name": "大阪府産業株式会社",
+  "items": [
+    {
+      "product_name": "商品D",
+      "model_number": "D-400",
+      "quantity": 26,
+      "unit_price": 35000,
+      "amount": 910000
+    }
+  ],
+  "total_amount": 910000,
+  "remarks": "大阪府向け定期納品"
+}

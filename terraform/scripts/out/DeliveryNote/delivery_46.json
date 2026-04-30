@@ -1,0 +1,31 @@
+{
+  "delivery_id": "DN-2026-046",
+  "delivery_date": "2026-04-19",
+  "prefecture": "鹿児島県",
+  "company_name": "株式会社鹿児島県サービス",
+  "items": [
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 5,
+      "unit_price": 8000,
+      "amount": 40000
+    },
+    {
+      "product_name": "商品D",
+      "model_number": "D-400",
+      "quantity": 6,
+      "unit_price": 35000,
+      "amount": 210000
+    },
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 1,
+      "unit_price": 2000,
+      "amount": 2000
+    }
+  ],
+  "total_amount": 252000,
+  "remarks": "鹿児島県向け定期納品"
+}

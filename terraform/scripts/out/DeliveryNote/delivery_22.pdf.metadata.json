@@ -1,0 +1,12 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "静岡県",
+    "company": "株式会社静岡県工業",
+    "deliveryDate": "2026-04-23",
+    "models": [
+      "C-300"
+    ]
+  }
+}

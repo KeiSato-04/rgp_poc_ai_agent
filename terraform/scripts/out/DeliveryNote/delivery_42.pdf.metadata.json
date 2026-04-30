@@ -1,0 +1,13 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "長崎県",
+    "company": "長崎県産業株式会社",
+    "deliveryDate": "2026-04-15",
+    "models": [
+      "D-400",
+      "A-100"
+    ]
+  }
+}

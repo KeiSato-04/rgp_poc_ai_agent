@@ -1,0 +1,14 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "福島県",
+    "company": "福島サービス株式会社",
+    "deliveryDate": "2026-04-08",
+    "models": [
+      "A-100",
+      "D-400",
+      "B-200"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "metadataAttributes": {
+    "category": "orders",
+    "documentType": "delivery_note",
+    "prefecture": "鳥取県",
+    "company": "有限会社鳥取電機",
+    "deliveryDate": "2026-04-04",
+    "models": [
+      "B-200"
+    ]
+  }
+}

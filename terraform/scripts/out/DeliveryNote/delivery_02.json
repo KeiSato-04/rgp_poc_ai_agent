@@ -1,0 +1,17 @@
+{
+  "delivery_id": "DN-2026-002",
+  "delivery_date": "2026-04-03",
+  "prefecture": "青森県",
+  "company_name": "青森県産業株式会社",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 3,
+      "unit_price": 2000,
+      "amount": 6000
+    }
+  ],
+  "total_amount": 6000,
+  "remarks": "青森県向け定期納品"
+}

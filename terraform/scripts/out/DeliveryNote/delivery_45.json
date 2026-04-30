@@ -1,0 +1,24 @@
+{
+  "delivery_id": "DN-2026-045",
+  "delivery_date": "2026-04-18",
+  "prefecture": "宮崎県",
+  "company_name": "宮崎県産業株式会社",
+  "items": [
+    {
+      "product_name": "商品C",
+      "model_number": "C-300",
+      "quantity": 26,
+      "unit_price": 2000,
+      "amount": 52000
+    },
+    {
+      "product_name": "商品D",
+      "model_number": "D-400",
+      "quantity": 23,
+      "unit_price": 35000,
+      "amount": 805000
+    }
+  ],
+  "total_amount": 857000,
+  "remarks": "宮崎県向け定期納品"
+}

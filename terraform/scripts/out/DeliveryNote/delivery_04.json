@@ -1,0 +1,31 @@
+{
+  "delivery_id": "DN-2026-004",
+  "delivery_date": "2026-04-05",
+  "prefecture": "宮城県",
+  "company_name": "宮城電機株式会社",
+  "items": [
+    {
+      "product_name": "商品B",
+      "model_number": "B-200",
+      "quantity": 2,
+      "unit_price": 8000,
+      "amount": 16000
+    },
+    {
+      "product_name": "商品D",
+      "model_number": "D-400",
+      "quantity": 29,
+      "unit_price": 35000,
+      "amount": 1015000
+    },
+    {
+      "product_name": "商品A",
+      "model_number": "A-100",
+      "quantity": 6,
+      "unit_price": 15000,
+      "amount": 90000
+    }
+  ],
+  "total_amount": 1121000,
+  "remarks": "宮城県向け定期納品"
+}
